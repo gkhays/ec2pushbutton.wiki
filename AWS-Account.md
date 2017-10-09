@@ -1,4 +1,4 @@
-## AWS IAM User
+### Add AWS IAM User
 
 In order to use the `ec2pushbutton` utility, you must have a valid user. It is best to not use the root user. Follow the steps below to create a suitable account. Navigate to the AWS IAM service and select users.
 
